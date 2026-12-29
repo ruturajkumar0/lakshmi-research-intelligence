@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --lri-surface: #ffffff;
+    --lri-bg: #f8fafc;
+    --lri-border: #e2e8f0;
+    --lri-accent: #1d63dc;
+  }
+
+  .dark {
+    --lri-surface: #0f172a;
+    --lri-bg: #020617;
+    --lri-border: #1e293b;
+    --lri-accent: #3b82f6;
+  }
+
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-editorial {
+  font-family: "Newsreader", Georgia, serif;
+}
+
+/* Accessible focus ring */
+*:focus-visible {
+  outline: 2px solid #1d63dc;
+  outline-offset: 2px;
+}
